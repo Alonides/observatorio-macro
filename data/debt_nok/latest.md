@@ -1,20 +1,20 @@
-# Informe Debt/NOK · 2026-11-27
+# Informe Debt/NOK · 2026-11-30
 
 **Estado oficial: Normal.** Sin configuración activa de crisis; vigilancia estructural normal
 
 El detector no identifica actualmente una configuración de crisis de deuda/dólar ni estrés material de NOK.
 
-**Actualizado en Oslo:** 2026-11-27 18:01. **Último dato oficial disponible:** 2026-11-26. **Bloque oficial más retrasado:** URR (43 días hábiles).
+**Actualizado en Oslo:** 2026-11-30 21:28. **Último dato oficial disponible:** 2026-11-27. **Bloque oficial más retrasado:** URR (44 días hábiles).
 
 ## Frescura oficial de los bloques
 
 | Bloque | Datos a | Retraso aproximado | Estado |
 |---|---|---:|---|
-| URP | 2026-11-20 | 4 días hábiles | Obsoleto |
-| URR | 2026-09-28 | 43 días hábiles | Obsoleto |
-| DSS | 2026-11-20 | 4 días hábiles | Obsoleto |
-| NKS | 2026-11-20 | 4 días hábiles | Obsoleto |
-| NRS | 2026-11-20 | 4 días hábiles | Obsoleto |
+| URP | 2026-11-20 | 5 días hábiles | Obsoleto |
+| URR | 2026-09-28 | 44 días hábiles | Obsoleto |
+| DSS | 2026-11-20 | 5 días hábiles | Obsoleto |
+| NKS | 2026-11-20 | 5 días hábiles | Obsoleto |
+| NRS | 2026-11-20 | 5 días hábiles | Obsoleto |
 
 ## Panel oficial de bloques
 
@@ -51,21 +51,21 @@ La vía rápida usa proxies primarios o secundarios expresamente identificados y
 | URP | 0.00 | 0.00 | 0.00 | inactive | 2026-11-20 |
 | URR | 0.00 | 0.00 | 0.00 | inactive | 2026-09-28 |
 | DSS | 0.00 | 0.00 | 0.00 | inactive | 2026-11-20 |
-| NKS | 15.40 | 29.04 | 13.64 | normal | 2026-11-25 |
-| NRS | 0.00 | 0.00 | 0.00 | inactive | 2026-11-25 |
+| NKS | 15.40 | 15.40 | 0.00 | normal | 2026-11-20 |
+| NRS | 0.00 | 0.00 | 0.00 | inactive | 2026-11-20 |
 
 ### Puentes de datos
 
 | Serie | Estado | Oficial hasta | Proxy hasta | Extensión hasta | Correlación | Error medio |
 |---|---|---|---|---|---:|---:|
-| DEXUSEU | active | 2026-11-20 | 2026-11-27 | 2026-11-27 | 0.607 | 0.205 pp |
-| DEXNOUS | active | 2026-11-20 | 2026-11-27 | 2026-11-27 | 0.683 | 0.263 pp |
-| DEXSDUS | active | 2026-11-20 | 2026-11-27 | 2026-11-27 | 0.695 | 0.256 pp |
-| DTWEXBGS | expired | 2026-11-20 | 2026-11-27 | — | 0.636 | 0.174 pp |
-| DCOILBRENTEU | active | 2026-11-24 | 2026-11-25 | 2026-11-25 | 0.739 | 1.952 pp |
+| DEXUSEU | expired | 2026-11-20 | 2026-11-30 | — | 0.609 | 0.208 pp |
+| DEXNOUS | expired | 2026-11-20 | 2026-11-30 | — | 0.682 | 0.267 pp |
+| DEXSDUS | expired | 2026-11-20 | 2026-11-30 | — | 0.696 | 0.259 pp |
+| DTWEXBGS | expired | 2026-11-20 | 2026-11-30 | — | 0.643 | 0.176 pp |
+| DCOILBRENTEU | active | 2026-11-24 | 2026-11-27 | 2026-11-27 | 0.739 | 1.952 pp |
 
 **Fuentes rápidas no disponibles:**
-- CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-11-09: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F09%2F2026: HTTP Error 403: Forbidden
+- CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-11-12: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F12%2F2026: HTTP Error 403: Forbidden
 
 ## Método y límites
 
