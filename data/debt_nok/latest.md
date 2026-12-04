@@ -1,20 +1,20 @@
-# Informe Debt/NOK · 2026-12-03
+# Informe Debt/NOK · 2026-12-04
 
 **Estado oficial: Normal.** Sin configuración activa de crisis; vigilancia estructural normal
 
 El detector no identifica actualmente una configuración de crisis de deuda/dólar ni estrés material de NOK.
 
-**Actualizado en Oslo:** 2026-12-03 09:22. **Último dato oficial disponible:** 2026-12-02. **Bloque oficial más retrasado:** URR (47 días hábiles).
+**Actualizado en Oslo:** 2026-12-04 16:26. **Último dato oficial disponible:** 2026-12-03. **Bloque oficial más retrasado:** URR (48 días hábiles).
 
 ## Frescura oficial de los bloques
 
 | Bloque | Datos a | Retraso aproximado | Estado |
 |---|---|---:|---|
-| URP | 2026-11-27 | 3 días hábiles | Retrasado |
-| URR | 2026-09-28 | 47 días hábiles | Obsoleto |
-| DSS | 2026-11-27 | 3 días hábiles | Retrasado |
-| NKS | 2026-11-23 | 7 días hábiles | Obsoleto |
-| NRS | 2026-11-23 | 7 días hábiles | Obsoleto |
+| URP | 2026-11-27 | 4 días hábiles | Obsoleto |
+| URR | 2026-09-28 | 48 días hábiles | Obsoleto |
+| DSS | 2026-11-27 | 4 días hábiles | Obsoleto |
+| NKS | 2026-11-23 | 8 días hábiles | Obsoleto |
+| NRS | 2026-11-23 | 8 días hábiles | Obsoleto |
 
 ## Panel oficial de bloques
 
@@ -58,15 +58,14 @@ La vía rápida usa proxies primarios o secundarios expresamente identificados y
 
 | Serie | Estado | Oficial hasta | Proxy hasta | Extensión hasta | Correlación | Error medio |
 |---|---|---|---|---|---:|---:|
-| DEXUSEU | expired | 2026-11-23 | 2026-12-02 | — | 0.612 | 0.215 pp |
-| DEXNOUS | expired | 2026-11-23 | 2026-12-02 | — | 0.689 | 0.276 pp |
-| DEXSDUS | expired | 2026-11-23 | 2026-12-02 | — | 0.697 | 0.257 pp |
-| DTWEXBGS | active | 2026-11-27 | 2026-12-02 | 2026-12-02 | 0.619 | 0.173 pp |
-| DCOILBRENTEU | active | 2026-11-24 | 2026-12-02 | 2026-12-02 | 0.739 | 1.952 pp |
+| DEXUSEU | expired | 2026-11-23 | 2026-12-04 | — | 0.612 | 0.215 pp |
+| DEXNOUS | expired | 2026-11-23 | 2026-12-04 | — | 0.689 | 0.276 pp |
+| DEXSDUS | expired | 2026-11-23 | 2026-12-04 | — | 0.697 | 0.257 pp |
+| DTWEXBGS | expired | 2026-11-27 | 2026-12-04 | — | 0.619 | 0.173 pp |
+| DCOILBRENTEU | active | 2026-12-01 | 2026-12-03 | 2026-12-03 | 0.734 | 1.918 pp |
 
 **Fuentes rápidas no disponibles:**
 - CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-11-16: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F16%2F2026: HTTP Error 403: Forbidden
-- EIA_WTI_SPOT: https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=DEMO_KEY&frequency=daily&data[0]=value&facets[series][]=RWTC&start=2025-07-21&sort[0][column]=period&sort[0][direction]=asc&offset=0&length=5000: HTTP Error 503: Service Unavailable
 
 ## Método y límites
 
