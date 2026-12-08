@@ -1,36 +1,36 @@
-# Informe Debt/NOK · 2026-12-07
+# Informe Debt/NOK · 2026-12-08
 
 **Estado oficial: Normal.** Sin configuración activa de crisis; vigilancia estructural normal
 
 El detector no identifica actualmente una configuración de crisis de deuda/dólar ni estrés material de NOK.
 
-**Actualizado en Oslo:** 2026-12-07 21:57. **Último dato oficial disponible:** 2026-12-04. **Bloque oficial más retrasado:** URR (49 días hábiles).
+**Actualizado en Oslo:** 2026-12-08 20:08. **Último dato oficial disponible:** 2026-12-07. **Bloque oficial más retrasado:** URR (50 días hábiles).
 
 ## Frescura oficial de los bloques
 
 | Bloque | Datos a | Retraso aproximado | Estado |
 |---|---|---:|---|
-| URP | 2026-11-27 | 5 días hábiles | Obsoleto |
-| URR | 2026-09-28 | 49 días hábiles | Obsoleto |
-| DSS | 2026-11-27 | 5 días hábiles | Obsoleto |
-| NKS | 2026-11-23 | 9 días hábiles | Obsoleto |
-| NRS | 2026-11-23 | 9 días hábiles | Obsoleto |
+| URP | 2026-12-04 | 1 día hábil | Actualizado |
+| URR | 2026-09-28 | 50 días hábiles | Obsoleto |
+| DSS | 2026-12-04 | 1 día hábil | Actualizado |
+| NKS | 2026-11-23 | 10 días hábiles | Obsoleto |
+| NRS | 2026-11-23 | 10 días hábiles | Obsoleto |
 
 ## Panel oficial de bloques
 
 | Bloque | Actual | Estado | Datos a | Hace 5 sesiones | Δ |
 |---|---:|---|---|---:|---:|
-| URP · Rechazo USA | 0.00 | inactive | 2026-11-27 | 0.00 | +0.00 |
+| URP · Rechazo USA | 0.00 | inactive | 2026-12-04 | 0.00 | +0.00 |
 | URR · Persistencia USA | 0.00 | inactive | 2026-09-28 | 0.00 | +0.00 |
-| DSS · Escasez de dólares | 0.00 | inactive | 2026-11-27 | 0.00 | +0.00 |
+| DSS · Escasez de dólares | 0.00 | inactive | 2026-12-04 | 0.00 | +0.00 |
 | NKS · Estrés NOK | 21.29 | normal | 2026-11-23 | 0.96 | +20.33 |
 | NRS · Reversión NOK | 0.00 | inactive | 2026-11-23 | 0.00 | +0.00 |
 
 ## Variables discriminantes oficiales
 
-- Treasury 30 años, cambio 10 sesiones: **-10.0 pb**.
-- Dólar amplio, caída 10 sesiones: **-1.18 %**.
-- VIX: **23.76**.
+- Treasury 30 años, cambio 10 sesiones: **-3.0 pb**.
+- Dólar amplio, caída 10 sesiones: **-0.86 %**.
+- VIX: **21.67**.
 - EUR/NOK, cambio 20 sesiones: **2.90 %**.
 - Debilidad NOK frente a SEK, 20 sesiones: **1.96 %**.
 - Residual NOK: **0.26σ**.
@@ -48,9 +48,9 @@ La vía rápida usa proxies primarios o secundarios expresamente identificados y
 
 | Bloque | Oficial | Provisional | Δ | Estado provisional | Datos provisionales a |
 |---|---:|---:|---:|---|---|
-| URP | 0.00 | 0.00 | 0.00 | inactive | 2026-11-27 |
+| URP | 0.00 | 0.00 | 0.00 | inactive | 2026-12-07 |
 | URR | 0.00 | 0.00 | 0.00 | inactive | 2026-09-28 |
-| DSS | 0.00 | 0.00 | 0.00 | inactive | 2026-11-27 |
+| DSS | 0.00 | 0.00 | 0.00 | inactive | 2026-12-07 |
 | NKS | 21.29 | 21.29 | 0.00 | normal | 2026-11-23 |
 | NRS | 0.00 | 0.00 | 0.00 | inactive | 2026-11-23 |
 
@@ -58,14 +58,14 @@ La vía rápida usa proxies primarios o secundarios expresamente identificados y
 
 | Serie | Estado | Oficial hasta | Proxy hasta | Extensión hasta | Correlación | Error medio |
 |---|---|---|---|---|---:|---:|
-| DEXUSEU | expired | 2026-11-23 | 2026-12-07 | — | 0.616 | 0.215 pp |
-| DEXNOUS | expired | 2026-11-23 | 2026-12-07 | — | 0.674 | 0.275 pp |
-| DEXSDUS | expired | 2026-11-23 | 2026-12-07 | — | 0.705 | 0.253 pp |
-| DTWEXBGS | expired | 2026-11-27 | 2026-12-07 | — | 0.621 | 0.171 pp |
-| DCOILBRENTEU | active | 2026-12-01 | 2026-12-04 | 2026-12-04 | 0.734 | 1.918 pp |
+| DEXUSEU | expired | 2026-11-23 | 2026-12-08 | — | 0.625 | 0.212 pp |
+| DEXNOUS | expired | 2026-11-23 | 2026-12-08 | — | 0.663 | 0.276 pp |
+| DEXSDUS | expired | 2026-11-23 | 2026-12-08 | — | 0.697 | 0.256 pp |
+| DTWEXBGS | active | 2026-12-04 | 2026-12-08 | 2026-12-08 | 0.606 | 0.173 pp |
+| DCOILBRENTEU | active | 2026-12-01 | 2026-12-07 | 2026-12-07 | 0.734 | 1.918 pp |
 
 **Fuentes rápidas no disponibles:**
-- CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-11-19: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F19%2F2026: HTTP Error 403: Forbidden
+- CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-11-20: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F20%2F2026: HTTP Error 403: Forbidden
 
 ## Método y límites
 
