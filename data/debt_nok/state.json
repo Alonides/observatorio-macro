@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-08T19:08:55.853472+00:00",
-  "report_date": "2026-12-08",
+  "updated_at": "2026-12-09T21:50:51.481672+00:00",
+  "report_date": "2026-12-09",
   "asof": "2026-12-04",
   "block_asof": {
     "URP": "2026-12-04",
     "URR": "2026-09-28",
     "DSS": "2026-12-04",
-    "NKS": "2026-11-23",
-    "NRS": "2026-11-23"
+    "NKS": "2026-12-04",
+    "NRS": "2026-12-04"
   },
   "freshness": {
     "quality": "stale",
     "label": "Obsoleto",
-    "latest_input_date": "2026-12-07",
+    "latest_input_date": "2026-12-08",
     "latest_block_date": "2026-12-04",
     "oldest_block": "URR",
     "oldest_block_date": "2026-09-28",
-    "maximum_business_day_lag": 50,
+    "maximum_business_day_lag": 51,
     "unavailable_blocks": [],
     "blocks": {
       "URP": {
         "asof": "2026-12-04",
-        "business_day_lag": 1,
-        "status": "fresh",
-        "label": "Actualizado",
+        "business_day_lag": 2,
+        "status": "delayed",
+        "label": "Retrasado",
         "inputs": {
-          "UST30": "2026-12-07",
+          "UST30": "2026-12-08",
           "BROAD_USD": "2026-12-04",
-          "VIX": "2026-12-07",
-          "US_BUND": "2026-12-07"
+          "VIX": "2026-12-08",
+          "US_BUND": "2026-12-08"
         }
       },
       "URR": {
         "asof": "2026-09-28",
-        "business_day_lag": 50,
+        "business_day_lag": 51,
         "status": "stale",
         "label": "Obsoleto",
         "inputs": {
-          "UST30": "2026-12-07",
+          "UST30": "2026-12-08",
           "BROAD_USD": "2026-12-04",
-          "VIX": "2026-12-07",
-          "US_BUND": "2026-12-07",
+          "VIX": "2026-12-08",
+          "US_BUND": "2026-12-08",
           "GOLD": "2026-09-28",
-          "REAL_10Y": "2026-12-07"
+          "REAL_10Y": "2026-12-08"
         }
       },
       "DSS": {
         "asof": "2026-12-04",
-        "business_day_lag": 1,
-        "status": "fresh",
-        "label": "Actualizado",
+        "business_day_lag": 2,
+        "status": "delayed",
+        "label": "Retrasado",
         "inputs": {
-          "UST30": "2026-12-07",
+          "UST30": "2026-12-08",
           "BROAD_USD": "2026-12-04",
-          "VIX": "2026-12-07"
+          "VIX": "2026-12-08"
         }
       },
       "NKS": {
-        "asof": "2026-11-23",
-        "business_day_lag": 10,
-        "status": "stale",
-        "label": "Obsoleto",
+        "asof": "2026-12-04",
+        "business_day_lag": 2,
+        "status": "delayed",
+        "label": "Retrasado",
         "inputs": {
-          "EUR_NOK": "2026-11-23",
-          "NOK_SEK": "2026-11-23",
-          "NOK_RESIDUAL": "2026-11-23",
-          "NORWAY_BUND": "2026-12-07"
+          "EUR_NOK": "2026-12-04",
+          "NOK_SEK": "2026-12-04",
+          "NOK_RESIDUAL": "2026-12-04",
+          "NORWAY_BUND": "2026-12-08"
         }
       },
       "NRS": {
-        "asof": "2026-11-23",
-        "business_day_lag": 10,
-        "status": "stale",
-        "label": "Obsoleto",
+        "asof": "2026-12-04",
+        "business_day_lag": 2,
+        "status": "delayed",
+        "label": "Retrasado",
         "inputs": {
-          "EUR_NOK": "2026-11-23",
-          "NOK_SEK": "2026-11-23",
-          "NOK_RESIDUAL": "2026-11-23",
-          "NORWAY_BUND": "2026-12-07",
-          "BRENT": "2026-12-01"
+          "EUR_NOK": "2026-12-04",
+          "NOK_SEK": "2026-12-04",
+          "NOK_RESIDUAL": "2026-12-04",
+          "NORWAY_BUND": "2026-12-08",
+          "BRENT": "2026-12-08"
         }
       }
     },
@@ -91,9 +91,11 @@
     "raw_level": "normal",
     "review_required": false,
     "active_targets": [
-      "DCOILBRENTEU",
+      "DEXNOUS",
+      "DEXSDUS",
+      "DEXUSEU",
       "DTWEXBGS"
     ]
   },
-  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-07,DTWEXBGS:2026-12-08"
+  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DEXNOUS:2026-12-09,DEXSDUS:2026-12-09,DEXUSEU:2026-12-09,DTWEXBGS:2026-12-09"
 }
