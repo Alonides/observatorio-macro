@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:41:11.194581+00:00",
+  "updated_at": "2026-12-16T17:39:03.112303+00:00",
   "report_date": "2026-12-16",
   "asof": "2026-12-11",
   "block_asof": {
@@ -65,7 +65,7 @@
           "EUR_NOK": "2026-12-11",
           "NOK_SEK": "2026-12-11",
           "NOK_RESIDUAL": "2026-12-08",
-          "NORWAY_BUND": "2026-12-14"
+          "NORWAY_BUND": "2026-12-15"
         }
       },
       "NRS": {
@@ -77,7 +77,7 @@
           "EUR_NOK": "2026-12-11",
           "NOK_SEK": "2026-12-11",
           "NOK_RESIDUAL": "2026-12-08",
-          "NORWAY_BUND": "2026-12-14",
+          "NORWAY_BUND": "2026-12-15",
           "BRENT": "2026-12-08"
         }
       }
@@ -96,5 +96,5 @@
       "DEXUSEU"
     ]
   },
-  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-14,DEXSDUS:2026-12-15,DEXUSEU:2026-12-15"
+  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-15,DEXSDUS:2026-12-16,DEXUSEU:2026-12-16"
 }
