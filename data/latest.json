@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:25:44.579703+00:00",
+  "generated_at": "2026-12-16T16:11:28.586877+00:00",
   "status": "operational_partial",
   "operational": true,
   "missing_core": [],
@@ -9,12 +9,7 @@
   "errors": [
     {
       "series_id": "GOLDAMGBD228NLBM",
-      "error": "LBMA: respuesta no interpretable: https://prices.lbma.org.uk/json/gold_am.json?cache=1797384352-2: HTTP Error 403: Forbidden",
-      "fallback_used": true
-    },
-    {
-      "series_id": "IORB",
-      "error": "Federal Reserve DDP: no se encontró Time Period",
+      "error": "LBMA: respuesta no interpretable: https://prices.lbma.org.uk/json/gold_am.json?cache=1797437496-2: HTTP Error 403: Forbidden",
       "fallback_used": true
     }
   ],
@@ -78,7 +73,7 @@
         "key": "repo",
         "label": "Tensión monetaria SOFR−IORB",
         "active": false,
-        "value": -0.010000000000000675,
+        "value": 0.04999999999999982,
         "threshold": "≥ +20 pb",
         "explanation": "Confirma tensión de financiación, no solo movimiento de precios."
       },
@@ -86,7 +81,7 @@
         "key": "stress",
         "label": "Pérdida de la función refugio / estrés",
         "active": false,
-        "value": 24.61,
+        "value": 25.4,
         "threshold": "VIX ≥ 35",
         "explanation": "Filtro conservador: exige estrés de mercado además del movimiento de precios."
       },
@@ -94,7 +89,7 @@
         "key": "global_duration",
         "label": "Reprecio global de duración",
         "active": false,
-        "value": -0.367,
+        "value": -0.3820872034999998,
         "threshold": "mediana pares ≥ +30 pb en 92 días",
         "explanation": "Japón, Alemania, Reino Unido, Noruega y eurozona sirven como cesta de pares."
       },
@@ -102,7 +97,7 @@
         "key": "us_specific",
         "label": "Prima estadounidense relativa",
         "active": false,
-        "value": 0.2370000000000001,
+        "value": 0.2520872034999999,
         "threshold": "EE. UU.−pares ≥ +35 pb en 92 días",
         "explanation": "Busca deterioro relativo y no solo un movimiento mundial de duración."
       }
@@ -212,9 +207,9 @@
       "stale_after_days": 7,
       "source": "Federal Reserve Bank of New York",
       "source_url": "https://markets.newyorkfed.org/",
-      "value": 4.14,
-      "observation_date": "2026-12-14",
-      "age_days": 2,
+      "value": 4.2,
+      "observation_date": "2026-12-15",
+      "age_days": 1,
       "quality": "ok"
     },
     {
@@ -227,8 +222,8 @@
       "source": "Federal Reserve Board",
       "source_url": "https://www.federalreserve.gov/datadownload/",
       "value": 4.15,
-      "observation_date": "2026-12-14",
-      "age_days": 2,
+      "observation_date": "2026-12-16",
+      "age_days": 0,
       "quality": "ok"
     },
     {
@@ -282,9 +277,9 @@
       "stale_after_days": 7,
       "source": "Cboe Global Markets",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "value": 24.61,
-      "observation_date": "2026-12-14",
-      "age_days": 2,
+      "value": 25.4,
+      "observation_date": "2026-12-15",
+      "age_days": 1,
       "quality": "ok"
     },
     {
@@ -380,7 +375,7 @@
       "stale_after_days": 7,
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
-      "value": 44566.598717579094,
+      "value": 42767.22885312318,
       "observation_date": "2026-12-16",
       "age_days": 0,
       "quality": "ok"
@@ -436,9 +431,9 @@
       "stale_after_days": 10,
       "source": "Deutsche Bundesbank",
       "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-      "value": 3.1,
-      "observation_date": "2026-12-15",
-      "age_days": 1,
+      "value": 3.09,
+      "observation_date": "2026-12-16",
+      "age_days": 0,
       "quality": "ok"
     },
     {
@@ -450,9 +445,9 @@
       "stale_after_days": 10,
       "source": "Bank of England",
       "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-      "value": 4.9878,
-      "observation_date": "2026-12-11",
-      "age_days": 5,
+      "value": 4.9753,
+      "observation_date": "2026-12-14",
+      "age_days": 2,
       "quality": "ok"
     },
     {
@@ -464,9 +459,9 @@
       "stale_after_days": 10,
       "source": "Norges Bank",
       "source_url": "https://www.norges-bank.no/en/topics/Statistics/norwegian-government-securities/generiske-statsrenter/",
-      "value": 4.071,
-      "observation_date": "2026-12-14",
-      "age_days": 2,
+      "value": 4.08,
+      "observation_date": "2026-12-15",
+      "age_days": 1,
       "quality": "ok"
     },
     {
@@ -478,9 +473,9 @@
       "stale_after_days": 10,
       "source": "European Central Bank",
       "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-      "value": 3.1562197315,
-      "observation_date": "2026-12-14",
-      "age_days": 2,
+      "value": 3.1588528374,
+      "observation_date": "2026-12-15",
+      "age_days": 1,
       "quality": "ok"
     },
     {
