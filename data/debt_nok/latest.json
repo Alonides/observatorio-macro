@@ -1,95 +1,95 @@
 {
   "schema_version": 3,
   "model_version": "1.0.3",
-  "generated_at": "2026-12-15T03:57:34.272653+00:00",
-  "generated_at_oslo": "2026-12-15T04:57:34.272653+01:00",
-  "report_date": "2026-12-15",
-  "mode": "weekly",
-  "asof": "2026-12-08",
+  "generated_at": "2026-12-16T02:41:11.194581+00:00",
+  "generated_at_oslo": "2026-12-16T03:41:11.194581+01:00",
+  "report_date": "2026-12-16",
+  "mode": "daily",
+  "asof": "2026-12-11",
   "block_asof": {
-    "URP": "2026-12-04",
+    "URP": "2026-12-11",
     "URR": "2026-09-28",
-    "DSS": "2026-12-04",
+    "DSS": "2026-12-11",
     "NKS": "2026-12-08",
     "NRS": "2026-12-08"
   },
-  "previous_asof": "2026-12-01",
+  "previous_asof": "2026-12-04",
   "previous_block_asof": {
-    "URP": "2026-11-27",
+    "URP": "2026-12-04",
     "URR": "2026-09-21",
-    "DSS": "2026-11-27",
+    "DSS": "2026-12-04",
     "NKS": "2026-12-01",
     "NRS": "2026-12-01"
   },
   "freshness": {
     "quality": "stale",
     "label": "Obsoleto",
-    "latest_input_date": "2026-12-14",
-    "latest_block_date": "2026-12-08",
+    "latest_input_date": "2026-12-15",
+    "latest_block_date": "2026-12-11",
     "oldest_block": "URR",
     "oldest_block_date": "2026-09-28",
-    "maximum_business_day_lag": 55,
+    "maximum_business_day_lag": 56,
     "unavailable_blocks": [],
     "blocks": {
       "URP": {
-        "asof": "2026-12-04",
-        "business_day_lag": 6,
-        "status": "stale",
-        "label": "Obsoleto",
+        "asof": "2026-12-11",
+        "business_day_lag": 2,
+        "status": "delayed",
+        "label": "Retrasado",
         "inputs": {
-          "UST30": "2026-12-14",
-          "BROAD_USD": "2026-12-04",
-          "VIX": "2026-12-14",
-          "US_BUND": "2026-12-14"
+          "UST30": "2026-12-15",
+          "BROAD_USD": "2026-12-11",
+          "VIX": "2026-12-15",
+          "US_BUND": "2026-12-15"
         }
       },
       "URR": {
         "asof": "2026-09-28",
-        "business_day_lag": 55,
+        "business_day_lag": 56,
         "status": "stale",
         "label": "Obsoleto",
         "inputs": {
-          "UST30": "2026-12-14",
-          "BROAD_USD": "2026-12-04",
-          "VIX": "2026-12-14",
-          "US_BUND": "2026-12-14",
+          "UST30": "2026-12-15",
+          "BROAD_USD": "2026-12-11",
+          "VIX": "2026-12-15",
+          "US_BUND": "2026-12-15",
           "GOLD": "2026-09-28",
-          "REAL_10Y": "2026-12-14"
+          "REAL_10Y": "2026-12-15"
         }
       },
       "DSS": {
-        "asof": "2026-12-04",
-        "business_day_lag": 6,
-        "status": "stale",
-        "label": "Obsoleto",
+        "asof": "2026-12-11",
+        "business_day_lag": 2,
+        "status": "delayed",
+        "label": "Retrasado",
         "inputs": {
-          "UST30": "2026-12-14",
-          "BROAD_USD": "2026-12-04",
-          "VIX": "2026-12-14"
+          "UST30": "2026-12-15",
+          "BROAD_USD": "2026-12-11",
+          "VIX": "2026-12-15"
         }
       },
       "NKS": {
         "asof": "2026-12-08",
-        "business_day_lag": 4,
+        "business_day_lag": 5,
         "status": "stale",
         "label": "Obsoleto",
         "inputs": {
           "EUR_NOK": "2026-12-11",
           "NOK_SEK": "2026-12-11",
           "NOK_RESIDUAL": "2026-12-08",
-          "NORWAY_BUND": "2026-12-11"
+          "NORWAY_BUND": "2026-12-14"
         }
       },
       "NRS": {
         "asof": "2026-12-08",
-        "business_day_lag": 4,
+        "business_day_lag": 5,
         "status": "stale",
         "label": "Obsoleto",
         "inputs": {
           "EUR_NOK": "2026-12-11",
           "NOK_SEK": "2026-12-11",
           "NOK_RESIDUAL": "2026-12-08",
-          "NORWAY_BUND": "2026-12-11",
+          "NORWAY_BUND": "2026-12-14",
           "BRENT": "2026-12-08"
         }
       }
@@ -110,32 +110,32 @@
   ],
   "current": {
     "model_version": "1.0.3",
-    "asof": "2026-12-08",
+    "asof": "2026-12-11",
     "status": "ok",
     "urp": {
-      "asof": "2026-12-04",
+      "asof": "2026-12-11",
       "score": 0.0,
       "state": "inactive",
       "gate": false,
-      "relative_confirmed": true,
+      "relative_confirmed": false,
       "coverage": 1.0,
       "values": {
-        "ust30_change_10_bp": -3.000000000000025,
-        "broad_usd_drop_10_pct": -0.8612810493073164,
-        "us10_bund10_spread_change_10_bp": 10.999999999999943,
+        "ust30_change_10_bp": -7.000000000000028,
+        "broad_usd_drop_10_pct": -0.9453326569243359,
+        "us10_bund10_spread_change_10_bp": 9.999999999999964,
         "gate": false,
         "sp500_decline_10_pct": null,
-        "vix": 21.67,
-        "vix_change_10_points": -14.219999999999999,
-        "vix_change_10_pct": -39.6210643633324,
+        "vix": 23.25,
+        "vix_change_10_points": -0.5100000000000016,
+        "vix_change_10_pct": -2.146464646464652,
         "vix_onset": false,
         "method": "Severity is max(S&P 500 decline, VIX level); the gate requires an equity fall or a high and rising VIX. A high but falling VIX does not open the gate."
       },
       "component_scores": {
         "yield": 0.0,
         "usd": 0.0,
-        "risk": 28.604400000000002,
-        "relative": 35.26666666666654
+        "risk": 30.69,
+        "relative": 32.999999999999886
       }
     },
     "urr": {
@@ -162,16 +162,16 @@
       "asof": "2026-09-28"
     },
     "dss": {
-      "asof": "2026-12-04",
+      "asof": "2026-12-11",
       "score": 0.0,
       "state": "inactive",
       "gate": false,
       "coverage": 1.0,
       "values": {
-        "broad_usd_rise_10_pct": 0.8612810493073164,
-        "broad_usd_rise_20_pct": 2.6284552584344256,
-        "vix": 21.67,
-        "ust30_change_10_bp": -3.000000000000025
+        "broad_usd_rise_10_pct": 0.9453326569243359,
+        "broad_usd_rise_20_pct": 2.135490067592438,
+        "vix": 23.25,
+        "ust30_change_10_bp": -7.000000000000028
       }
     },
     "nks": {
@@ -391,81 +391,81 @@
     },
     "method_note_v041": "URP requires a fresh risk-off onset. NKS and NRS use a walk-forward Huber residual of EUR/NOK against EUR/SEK, Brent and VIX. Every score at t is fitted and standardised only with information available before t. NRS gate completion is reported separately from its operational alert.",
     "block_asof": {
-      "URP": "2026-12-04",
+      "URP": "2026-12-11",
       "URR": "2026-09-28",
-      "DSS": "2026-12-04",
+      "DSS": "2026-12-11",
       "NKS": "2026-12-08",
       "NRS": "2026-12-08"
     },
     "freshness": {
       "quality": "stale",
       "label": "Obsoleto",
-      "latest_input_date": "2026-12-14",
-      "latest_block_date": "2026-12-08",
+      "latest_input_date": "2026-12-15",
+      "latest_block_date": "2026-12-11",
       "oldest_block": "URR",
       "oldest_block_date": "2026-09-28",
-      "maximum_business_day_lag": 55,
+      "maximum_business_day_lag": 56,
       "unavailable_blocks": [],
       "blocks": {
         "URP": {
-          "asof": "2026-12-04",
-          "business_day_lag": 6,
-          "status": "stale",
-          "label": "Obsoleto",
+          "asof": "2026-12-11",
+          "business_day_lag": 2,
+          "status": "delayed",
+          "label": "Retrasado",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14",
-            "US_BUND": "2026-12-14"
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15",
+            "US_BUND": "2026-12-15"
           }
         },
         "URR": {
           "asof": "2026-09-28",
-          "business_day_lag": 55,
+          "business_day_lag": 56,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14",
-            "US_BUND": "2026-12-14",
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15",
+            "US_BUND": "2026-12-15",
             "GOLD": "2026-09-28",
-            "REAL_10Y": "2026-12-14"
+            "REAL_10Y": "2026-12-15"
           }
         },
         "DSS": {
-          "asof": "2026-12-04",
-          "business_day_lag": 6,
-          "status": "stale",
-          "label": "Obsoleto",
+          "asof": "2026-12-11",
+          "business_day_lag": 2,
+          "status": "delayed",
+          "label": "Retrasado",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14"
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15"
           }
         },
         "NKS": {
           "asof": "2026-12-08",
-          "business_day_lag": 4,
+          "business_day_lag": 5,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
             "EUR_NOK": "2026-12-11",
             "NOK_SEK": "2026-12-11",
             "NOK_RESIDUAL": "2026-12-08",
-            "NORWAY_BUND": "2026-12-11"
+            "NORWAY_BUND": "2026-12-14"
           }
         },
         "NRS": {
           "asof": "2026-12-08",
-          "business_day_lag": 4,
+          "business_day_lag": 5,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
             "EUR_NOK": "2026-12-11",
             "NOK_SEK": "2026-12-11",
             "NOK_RESIDUAL": "2026-12-08",
-            "NORWAY_BUND": "2026-12-11",
+            "NORWAY_BUND": "2026-12-14",
             "BRENT": "2026-12-08"
           }
         }
@@ -490,10 +490,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-12-04",
-          "freshness_status": "stale",
-          "freshness_label": "Obsoleto",
-          "business_day_lag": 6
+          "asof": "2026-12-11",
+          "freshness_status": "delayed",
+          "freshness_label": "Retrasado",
+          "business_day_lag": 2
         },
         "URR": {
           "key": "URR",
@@ -504,7 +504,7 @@
           "asof": "2026-09-28",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 55
+          "business_day_lag": 56
         },
         "DSS": {
           "key": "DSS",
@@ -512,10 +512,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-12-04",
-          "freshness_status": "stale",
-          "freshness_label": "Obsoleto",
-          "business_day_lag": 6
+          "asof": "2026-12-11",
+          "freshness_status": "delayed",
+          "freshness_label": "Retrasado",
+          "business_day_lag": 2
         },
         "NKS": {
           "key": "NKS",
@@ -526,7 +526,7 @@
           "asof": "2026-12-08",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 4
+          "business_day_lag": 5
         },
         "NRS": {
           "key": "NRS",
@@ -537,7 +537,7 @@
           "asof": "2026-12-08",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 4
+          "business_day_lag": 5
         }
       },
       "data_quality": "complete",
@@ -553,32 +553,32 @@
   },
   "previous": {
     "model_version": "1.0.3",
-    "asof": "2026-12-01",
+    "asof": "2026-12-04",
     "status": "ok",
     "urp": {
-      "asof": "2026-11-27",
+      "asof": "2026-12-04",
       "score": 0.0,
       "state": "inactive",
       "gate": false,
-      "relative_confirmed": false,
+      "relative_confirmed": true,
       "coverage": 1.0,
       "values": {
-        "ust30_change_10_bp": -9.999999999999964,
-        "broad_usd_drop_10_pct": -1.179011826839993,
-        "us10_bund10_spread_change_10_bp": -15.999999999999925,
+        "ust30_change_10_bp": -3.000000000000025,
+        "broad_usd_drop_10_pct": -0.8612810493073164,
+        "us10_bund10_spread_change_10_bp": 10.999999999999943,
         "gate": false,
         "sp500_decline_10_pct": null,
-        "vix": 23.76,
-        "vix_change_10_points": 4.460000000000001,
-        "vix_change_10_pct": 23.108808290155448,
+        "vix": 21.67,
+        "vix_change_10_points": -14.219999999999999,
+        "vix_change_10_pct": -39.6210643633324,
         "vix_onset": false,
         "method": "Severity is max(S&P 500 decline, VIX level); the gate requires an equity fall or a high and rising VIX. A high but falling VIX does not open the gate."
       },
       "component_scores": {
         "yield": 0.0,
         "usd": 0.0,
-        "risk": 31.3632,
-        "relative": 0.0
+        "risk": 28.604400000000002,
+        "relative": 35.26666666666654
       }
     },
     "urr": {
@@ -605,16 +605,16 @@
       "asof": "2026-09-21"
     },
     "dss": {
-      "asof": "2026-11-27",
+      "asof": "2026-12-04",
       "score": 0.0,
       "state": "inactive",
       "gate": false,
       "coverage": 1.0,
       "values": {
-        "broad_usd_rise_10_pct": 1.179011826839993,
-        "broad_usd_rise_20_pct": 1.7554499787031608,
-        "vix": 23.76,
-        "ust30_change_10_bp": -9.999999999999964
+        "broad_usd_rise_10_pct": 0.8612810493073164,
+        "broad_usd_rise_20_pct": 2.6284552584344256,
+        "vix": 21.67,
+        "ust30_change_10_bp": -3.000000000000025
       }
     },
     "nks": {
@@ -834,81 +834,81 @@
     },
     "method_note_v041": "URP requires a fresh risk-off onset. NKS and NRS use a walk-forward Huber residual of EUR/NOK against EUR/SEK, Brent and VIX. Every score at t is fitted and standardised only with information available before t. NRS gate completion is reported separately from its operational alert.",
     "block_asof": {
-      "URP": "2026-11-27",
+      "URP": "2026-12-04",
       "URR": "2026-09-21",
-      "DSS": "2026-11-27",
+      "DSS": "2026-12-04",
       "NKS": "2026-12-01",
       "NRS": "2026-12-01"
     },
     "freshness": {
       "quality": "stale",
       "label": "Obsoleto",
-      "latest_input_date": "2026-12-14",
-      "latest_block_date": "2026-12-01",
+      "latest_input_date": "2026-12-15",
+      "latest_block_date": "2026-12-04",
       "oldest_block": "URR",
       "oldest_block_date": "2026-09-21",
-      "maximum_business_day_lag": 60,
+      "maximum_business_day_lag": 61,
       "unavailable_blocks": [],
       "blocks": {
         "URP": {
-          "asof": "2026-11-27",
-          "business_day_lag": 11,
+          "asof": "2026-12-04",
+          "business_day_lag": 7,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14",
-            "US_BUND": "2026-12-14"
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15",
+            "US_BUND": "2026-12-15"
           }
         },
         "URR": {
           "asof": "2026-09-21",
-          "business_day_lag": 60,
+          "business_day_lag": 61,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14",
-            "US_BUND": "2026-12-14",
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15",
+            "US_BUND": "2026-12-15",
             "GOLD": "2026-09-28",
-            "REAL_10Y": "2026-12-14"
+            "REAL_10Y": "2026-12-15"
           }
         },
         "DSS": {
-          "asof": "2026-11-27",
-          "business_day_lag": 11,
+          "asof": "2026-12-04",
+          "business_day_lag": 7,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14"
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15"
           }
         },
         "NKS": {
           "asof": "2026-12-01",
-          "business_day_lag": 9,
+          "business_day_lag": 10,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
             "EUR_NOK": "2026-12-11",
             "NOK_SEK": "2026-12-11",
             "NOK_RESIDUAL": "2026-12-08",
-            "NORWAY_BUND": "2026-12-11"
+            "NORWAY_BUND": "2026-12-14"
           }
         },
         "NRS": {
           "asof": "2026-12-01",
-          "business_day_lag": 9,
+          "business_day_lag": 10,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
             "EUR_NOK": "2026-12-11",
             "NOK_SEK": "2026-12-11",
             "NOK_RESIDUAL": "2026-12-08",
-            "NORWAY_BUND": "2026-12-11",
+            "NORWAY_BUND": "2026-12-14",
             "BRENT": "2026-12-08"
           }
         }
@@ -933,10 +933,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-11-27",
+          "asof": "2026-12-04",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 11
+          "business_day_lag": 7
         },
         "URR": {
           "key": "URR",
@@ -947,7 +947,7 @@
           "asof": "2026-09-21",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 60
+          "business_day_lag": 61
         },
         "DSS": {
           "key": "DSS",
@@ -955,10 +955,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-11-27",
+          "asof": "2026-12-04",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 11
+          "business_day_lag": 7
         },
         "NKS": {
           "key": "NKS",
@@ -969,7 +969,7 @@
           "asof": "2026-12-01",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 9
+          "business_day_lag": 10
         },
         "NRS": {
           "key": "NRS",
@@ -980,7 +980,7 @@
           "asof": "2026-12-01",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 9
+          "business_day_lag": 10
         }
       },
       "data_quality": "complete",
@@ -1008,7 +1008,7 @@
     "delivery": "Panel web y notificación de GitHub asignada a Alonides"
   },
   "delivery_note": "El informe periódico se publica en el panel. GitHub crea o comenta un hilo asignado a Alonides, que normalmente genera un aviso por correo.",
-  "notification_title": "Debt/NOK · Normal · 2026-12-15",
+  "notification_title": "Debt/NOK · Normal · 2026-12-16",
   "fast_lane": {
     "version": "1.0.3",
     "provisional": true,
@@ -1023,82 +1023,82 @@
     "message": "La vía rápida provisional no eleva el nivel de la lectura oficial.",
     "asof": "2026-12-11",
     "block_asof": {
-      "URP": "2026-12-04",
+      "URP": "2026-12-11",
       "URR": "2026-09-28",
-      "DSS": "2026-12-04",
+      "DSS": "2026-12-11",
       "NKS": "2026-12-11",
       "NRS": "2026-12-11"
     },
     "freshness": {
       "quality": "stale",
       "label": "Obsoleto",
-      "latest_input_date": "2026-12-14",
+      "latest_input_date": "2026-12-15",
       "latest_block_date": "2026-12-11",
       "oldest_block": "URR",
       "oldest_block_date": "2026-09-28",
-      "maximum_business_day_lag": 55,
+      "maximum_business_day_lag": 56,
       "unavailable_blocks": [],
       "blocks": {
         "URP": {
-          "asof": "2026-12-04",
-          "business_day_lag": 6,
-          "status": "stale",
-          "label": "Obsoleto",
+          "asof": "2026-12-11",
+          "business_day_lag": 2,
+          "status": "delayed",
+          "label": "Retrasado",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14",
-            "US_BUND": "2026-12-14"
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15",
+            "US_BUND": "2026-12-15"
           }
         },
         "URR": {
           "asof": "2026-09-28",
-          "business_day_lag": 55,
+          "business_day_lag": 56,
           "status": "stale",
           "label": "Obsoleto",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14",
-            "US_BUND": "2026-12-14",
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15",
+            "US_BUND": "2026-12-15",
             "GOLD": "2026-09-28",
-            "REAL_10Y": "2026-12-14"
+            "REAL_10Y": "2026-12-15"
           }
         },
         "DSS": {
-          "asof": "2026-12-04",
-          "business_day_lag": 6,
-          "status": "stale",
-          "label": "Obsoleto",
+          "asof": "2026-12-11",
+          "business_day_lag": 2,
+          "status": "delayed",
+          "label": "Retrasado",
           "inputs": {
-            "UST30": "2026-12-14",
-            "BROAD_USD": "2026-12-04",
-            "VIX": "2026-12-14"
+            "UST30": "2026-12-15",
+            "BROAD_USD": "2026-12-11",
+            "VIX": "2026-12-15"
           }
         },
         "NKS": {
           "asof": "2026-12-11",
-          "business_day_lag": 1,
-          "status": "fresh",
-          "label": "Actualizado",
+          "business_day_lag": 2,
+          "status": "delayed",
+          "label": "Retrasado",
           "inputs": {
             "EUR_NOK": "2026-12-11",
             "NOK_SEK": "2026-12-11",
             "NOK_RESIDUAL": "2026-12-11",
-            "NORWAY_BUND": "2026-12-11"
+            "NORWAY_BUND": "2026-12-14"
           }
         },
         "NRS": {
           "asof": "2026-12-11",
-          "business_day_lag": 1,
-          "status": "fresh",
-          "label": "Actualizado",
+          "business_day_lag": 2,
+          "status": "delayed",
+          "label": "Retrasado",
           "inputs": {
             "EUR_NOK": "2026-12-11",
             "NOK_SEK": "2026-12-11",
             "NOK_RESIDUAL": "2026-12-11",
-            "NORWAY_BUND": "2026-12-11",
-            "BRENT": "2026-12-11"
+            "NORWAY_BUND": "2026-12-14",
+            "BRENT": "2026-12-14"
           }
         }
       },
@@ -1111,8 +1111,8 @@
         "delta": 0.0,
         "official_state": "inactive",
         "provisional_state": "inactive",
-        "official_asof": "2026-12-04",
-        "provisional_asof": "2026-12-04"
+        "official_asof": "2026-12-11",
+        "provisional_asof": "2026-12-11"
       },
       "URR": {
         "official_score": 0.0,
@@ -1129,8 +1129,8 @@
         "delta": 0.0,
         "official_state": "inactive",
         "provisional_state": "inactive",
-        "official_asof": "2026-12-04",
-        "provisional_asof": "2026-12-04"
+        "official_asof": "2026-12-11",
+        "provisional_asof": "2026-12-11"
       },
       "NKS": {
         "official_score": 12.07,
@@ -1167,10 +1167,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-12-04",
-          "freshness_status": "stale",
-          "freshness_label": "Obsoleto",
-          "business_day_lag": 6
+          "asof": "2026-12-11",
+          "freshness_status": "delayed",
+          "freshness_label": "Retrasado",
+          "business_day_lag": 2
         },
         "URR": {
           "key": "URR",
@@ -1181,7 +1181,7 @@
           "asof": "2026-09-28",
           "freshness_status": "stale",
           "freshness_label": "Obsoleto",
-          "business_day_lag": 55
+          "business_day_lag": 56
         },
         "DSS": {
           "key": "DSS",
@@ -1189,10 +1189,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-12-04",
-          "freshness_status": "stale",
-          "freshness_label": "Obsoleto",
-          "business_day_lag": 6
+          "asof": "2026-12-11",
+          "freshness_status": "delayed",
+          "freshness_label": "Retrasado",
+          "business_day_lag": 2
         },
         "NKS": {
           "key": "NKS",
@@ -1201,9 +1201,9 @@
           "state": "normal",
           "coverage": 1.0,
           "asof": "2026-12-11",
-          "freshness_status": "fresh",
-          "freshness_label": "Actualizado",
-          "business_day_lag": 1
+          "freshness_status": "delayed",
+          "freshness_label": "Retrasado",
+          "business_day_lag": 2
         },
         "NRS": {
           "key": "NRS",
@@ -1212,9 +1212,9 @@
           "state": "inactive",
           "coverage": 1.0,
           "asof": "2026-12-11",
-          "freshness_status": "fresh",
-          "freshness_label": "Actualizado",
-          "business_day_lag": 1
+          "freshness_status": "delayed",
+          "freshness_label": "Retrasado",
+          "business_day_lag": 2
         }
       },
       "data_quality": "complete",
@@ -1228,7 +1228,7 @@
     },
     "bridge": {
       "version": "1.0.3",
-      "generated_at": "2026-12-15T03:57:36.867950+00:00",
+      "generated_at": "2026-12-16T02:41:15.746678+00:00",
       "available": true,
       "status": "active",
       "active_targets": [
@@ -1254,56 +1254,56 @@
           "status": "active",
           "provisional": true,
           "official_last": "2026-12-11",
-          "proxy_last": "2026-12-14",
+          "proxy_last": "2026-12-15",
           "bridge_start": "2026-12-14",
-          "bridge_end": "2026-12-14",
-          "bridge_observations": 1,
+          "bridge_end": "2026-12-15",
+          "bridge_observations": 2,
           "anchor_date": "2026-12-11",
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 59,
-            "correlation": 0.6175,
-            "mae_pct_points": 0.2349,
-            "sign_agreement": 0.7797,
-            "overlap_start": "2026-09-17",
+            "overlap_returns": 58,
+            "correlation": 0.6087,
+            "mae_pct_points": 0.2385,
+            "sign_agreement": 0.7759,
+            "overlap_start": "2026-09-18",
             "overlap_end": "2026-12-11",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 57,
-                "corr": -0.1184,
-                "mae": 0.4231
+                "n": 56,
+                "corr": -0.1118,
+                "mae": 0.4212
               },
               {
                 "lag": -1,
-                "n": 58,
-                "corr": -0.0906,
-                "mae": 0.4244
+                "n": 57,
+                "corr": -0.0929,
+                "mae": 0.4256
               },
               {
                 "lag": 0,
-                "n": 59,
-                "corr": 0.6175,
-                "mae": 0.2349
+                "n": 58,
+                "corr": 0.6087,
+                "mae": 0.2385
               },
               {
                 "lag": 1,
-                "n": 60,
-                "corr": 0.0441,
-                "mae": 0.3884
+                "n": 59,
+                "corr": 0.0486,
+                "mae": 0.3873
               },
               {
                 "lag": 2,
                 "n": 60,
-                "corr": 0.1289,
-                "mae": 0.3621
+                "corr": 0.1332,
+                "mae": 0.3559
               }
             ]
           },
           "reason": "proxy_return_splice",
-          "business_day_gap": 1,
-          "maximum_bridge_move_pct_observed": 0.61
+          "business_day_gap": 2,
+          "maximum_bridge_move_pct_observed": 0.8041
         },
         "DEXNOUS": {
           "target": "DEXNOUS",
@@ -1318,50 +1318,50 @@
           "status": "rejected",
           "provisional": true,
           "official_last": "2026-12-11",
-          "proxy_last": "2026-12-14",
+          "proxy_last": "2026-12-15",
           "bridge_start": null,
           "bridge_end": null,
           "bridge_observations": 0,
           "anchor_date": null,
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 59,
-            "correlation": 0.6372,
-            "mae_pct_points": 0.3026,
-            "sign_agreement": 0.7458,
-            "overlap_start": "2026-09-17",
+            "overlap_returns": 58,
+            "correlation": 0.6237,
+            "mae_pct_points": 0.3068,
+            "sign_agreement": 0.7414,
+            "overlap_start": "2026-09-18",
             "overlap_end": "2026-12-11",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 57,
-                "corr": 0.164,
-                "mae": 0.5011
+                "n": 56,
+                "corr": 0.1648,
+                "mae": 0.4979
               },
               {
                 "lag": -1,
-                "n": 58,
-                "corr": 0.1425,
-                "mae": 0.4791
+                "n": 57,
+                "corr": 0.1503,
+                "mae": 0.4736
               },
               {
                 "lag": 0,
-                "n": 59,
-                "corr": 0.6372,
-                "mae": 0.3026
+                "n": 58,
+                "corr": 0.6237,
+                "mae": 0.3068
               },
               {
                 "lag": 1,
-                "n": 60,
-                "corr": 0.1687,
-                "mae": 0.4759
+                "n": 59,
+                "corr": 0.1727,
+                "mae": 0.4715
               },
               {
                 "lag": 2,
                 "n": 60,
-                "corr": 0.3309,
-                "mae": 0.4173
+                "corr": 0.343,
+                "mae": 0.4143
               }
             ]
           },
@@ -1380,56 +1380,56 @@
           "status": "active",
           "provisional": true,
           "official_last": "2026-12-11",
-          "proxy_last": "2026-12-14",
+          "proxy_last": "2026-12-15",
           "bridge_start": "2026-12-14",
-          "bridge_end": "2026-12-14",
-          "bridge_observations": 1,
+          "bridge_end": "2026-12-15",
+          "bridge_observations": 2,
           "anchor_date": "2026-12-11",
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 59,
-            "correlation": 0.6894,
-            "mae_pct_points": 0.2645,
-            "sign_agreement": 0.8475,
-            "overlap_start": "2026-09-17",
+            "overlap_returns": 58,
+            "correlation": 0.6871,
+            "mae_pct_points": 0.2668,
+            "sign_agreement": 0.8448,
+            "overlap_start": "2026-09-18",
             "overlap_end": "2026-12-11",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 57,
-                "corr": 0.1006,
-                "mae": 0.5151
+                "n": 56,
+                "corr": 0.1076,
+                "mae": 0.514
               },
               {
                 "lag": -1,
-                "n": 58,
-                "corr": 0.0602,
-                "mae": 0.5361
+                "n": 57,
+                "corr": 0.0544,
+                "mae": 0.5441
               },
               {
                 "lag": 0,
-                "n": 59,
-                "corr": 0.6894,
-                "mae": 0.2645
+                "n": 58,
+                "corr": 0.6871,
+                "mae": 0.2668
               },
               {
                 "lag": 1,
-                "n": 60,
-                "corr": 0.1622,
-                "mae": 0.5164
+                "n": 59,
+                "corr": 0.1653,
+                "mae": 0.5188
               },
               {
                 "lag": 2,
                 "n": 60,
-                "corr": 0.093,
-                "mae": 0.4874
+                "corr": 0.0894,
+                "mae": 0.4956
               }
             ]
           },
           "reason": "proxy_return_splice",
-          "business_day_gap": 1,
-          "maximum_bridge_move_pct_observed": 0.7297
+          "business_day_gap": 2,
+          "maximum_bridge_move_pct_observed": 1.4184
         },
         "DTWEXBGS": {
           "target": "DTWEXBGS",
@@ -1441,58 +1441,57 @@
           "maximum_mae_pct": 0.8,
           "maximum_anchor_gap_days": 1,
           "maximum_bridge_move_pct": 4.0,
-          "status": "expired",
+          "status": "rejected",
           "provisional": true,
-          "official_last": "2026-12-04",
-          "proxy_last": "2026-12-14",
+          "official_last": "2026-12-11",
+          "proxy_last": "2026-12-15",
           "bridge_start": null,
           "bridge_end": null,
           "bridge_observations": 0,
           "anchor_date": null,
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 54,
-            "correlation": 0.5989,
-            "mae_pct_points": 0.1819,
-            "sign_agreement": 0.7222,
-            "overlap_start": "2026-09-17",
-            "overlap_end": "2026-12-04",
+            "overlap_returns": 58,
+            "correlation": 0.5741,
+            "mae_pct_points": 0.1879,
+            "sign_agreement": 0.7241,
+            "overlap_start": "2026-09-18",
+            "overlap_end": "2026-12-11",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 52,
-                "corr": -0.0594,
-                "mae": 0.3118
+                "n": 56,
+                "corr": 0.0166,
+                "mae": 0.2997
               },
               {
                 "lag": -1,
-                "n": 53,
-                "corr": -0.0888,
-                "mae": 0.3332
+                "n": 57,
+                "corr": -0.1407,
+                "mae": 0.3428
               },
               {
                 "lag": 0,
-                "n": 54,
-                "corr": 0.5989,
-                "mae": 0.1819
+                "n": 58,
+                "corr": 0.5741,
+                "mae": 0.1879
               },
               {
                 "lag": 1,
-                "n": 55,
-                "corr": -0.0096,
-                "mae": 0.3083
+                "n": 59,
+                "corr": -0.0118,
+                "mae": 0.3096
               },
               {
                 "lag": 2,
-                "n": 56,
-                "corr": 0.0017,
-                "mae": 0.2914
+                "n": 60,
+                "corr": 0.0407,
+                "mae": 0.2846
               }
             ]
           },
-          "reason": "official_anchor_too_old",
-          "business_day_gap": 6
+          "reason": "tracking_correlation_below_threshold"
         },
         "DCOILBRENTEU": {
           "target": "DCOILBRENTEU",
@@ -1507,10 +1506,10 @@
           "status": "active",
           "provisional": true,
           "official_last": "2026-12-08",
-          "proxy_last": "2026-12-11",
+          "proxy_last": "2026-12-14",
           "bridge_start": "2026-12-09",
-          "bridge_end": "2026-12-11",
-          "bridge_observations": 3,
+          "bridge_end": "2026-12-14",
+          "bridge_observations": 4,
           "anchor_date": "2026-12-08",
           "validation": {
             "proxy_lag_business_days": 0,
@@ -1555,7 +1554,7 @@
             ]
           },
           "reason": "proxy_return_splice",
-          "business_day_gap": 3,
+          "business_day_gap": 4,
           "maximum_bridge_move_pct_observed": 6.5895,
           "secondary_source": true
         }
@@ -1565,7 +1564,7 @@
           "provider": "European Central Bank",
           "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
           "status": "ok",
-          "latest": "2026-12-14",
+          "latest": "2026-12-15",
           "observations": {
             "ECB_DEXUSEU": 64,
             "ECB_DEXNOUS": 64,
@@ -1596,7 +1595,7 @@
           "url": "https://americasoilwatch.com/api/v1/brent-history",
           "current_url": "https://americasoilwatch.com/api/v1/brent",
           "status": "ok",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "observations": 365,
           "role": "secondary public Brent futures fallback",
           "secondary": true,
@@ -1606,11 +1605,11 @@
         }
       },
       "errors": {
-        "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-11-27: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F27%2F2026: HTTP Error 403: Forbidden"
+        "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-11-30: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F30%2F2026: HTTP Error 403: Forbidden"
       },
       "method": "Returns from faster primary or explicitly labelled secondary proxy series are spliced to the last official level. Official observations are never overwritten; every splice is short-lived, overlap-validated and provisional."
     },
-    "fingerprint": "normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-11,DEXSDUS:2026-12-14,DEXUSEU:2026-12-14",
+    "fingerprint": "normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-14,DEXSDUS:2026-12-15,DEXUSEU:2026-12-15",
     "disclaimer": "La vía rápida usa proxies primarios o secundarios expresamente identificados y validados. No confirma por sí sola un cambio de régimen; la lectura oficial conserva prioridad.",
     "terminology_note": "Primary and secondary provisional sources are distinguished from the authoritative official lane.",
     "residual": {
@@ -1626,7 +1625,7 @@
       "DEXUSEU": 2234,
       "DEXSDUS": 2234,
       "DCOILBRENTEU": 2265,
-      "VIXCLS": 2284
+      "VIXCLS": 2285
     },
     "factor_errors": {},
     "official_residual_points": 1409,
@@ -1639,17 +1638,17 @@
       "DEXUSEU"
     ],
     "fast_bridge_errors": {
-      "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-11-27: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F27%2F2026: HTTP Error 403: Forbidden"
+      "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-11-30: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=11%2F30%2F2026: HTTP Error 403: Forbidden"
     },
     "fast_residual_points": 1412,
     "fast_residual_start": "2021-02-26",
     "fast_residual_end": "2026-12-11"
   },
   "notification": {
-    "notify": true,
+    "notify": false,
     "changed": true,
-    "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-11,DEXSDUS:2026-12-14,DEXUSEU:2026-12-14",
-    "previous_fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-10,DEXNOUS:2026-12-11,DEXSDUS:2026-12-11,DEXUSEU:2026-12-11",
+    "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-14,DEXSDUS:2026-12-15,DEXUSEU:2026-12-15",
+    "previous_fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-11,DEXSDUS:2026-12-14,DEXUSEU:2026-12-14",
     "official_material": false,
     "provisional_review": false,
     "channel": "github_issue_notification"
