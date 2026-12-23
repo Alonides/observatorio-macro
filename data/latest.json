@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:52:37.872164+00:00",
+  "generated_at": "2026-12-23T12:32:51.251560+00:00",
   "status": "operational_partial",
   "operational": true,
   "missing_core": [],
@@ -9,12 +9,12 @@
   "errors": [
     {
       "series_id": "GOLDAMGBD228NLBM",
-      "error": "LBMA: respuesta no interpretable: https://prices.lbma.org.uk/json/gold_am.json?cache=1797943965-2: HTTP Error 403: Forbidden",
+      "error": "LBMA: respuesta no interpretable: https://prices.lbma.org.uk/json/gold_am.json?cache=1798029179-2: HTTP Error 403: Forbidden",
       "fallback_used": true
     },
     {
-      "series_id": "IRLTLT01EZM156N",
-      "error": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?format=csvdata&startPeriod=2025-08-09: The read operation timed out",
+      "series_id": "IORB",
+      "error": "Federal Reserve DDP: no se encontró Time Period",
       "fallback_used": true
     }
   ],
@@ -22,13 +22,13 @@
     {
       "id": "US_2S10S",
       "title": "Pendiente EE. UU. 2–10",
-      "value": 16.0,
+      "value": 17.0,
       "unit": "pb"
     },
     {
       "id": "US_2S30S",
       "title": "Pendiente EE. UU. 2–30",
-      "value": 55.0,
+      "value": 56.0,
       "unit": "pb"
     },
     {
@@ -62,7 +62,7 @@
         "key": "real_yield",
         "label": "Rendimiento real a la alza",
         "active": false,
-        "value": 0.18999999999999995,
+        "value": 0.23999999999999977,
         "threshold": "≥ +50 pb en 92 días",
         "explanation": "El mercado exige más rentabilidad real."
       },
@@ -78,7 +78,7 @@
         "key": "repo",
         "label": "Tensión monetaria SOFR−IORB",
         "active": false,
-        "value": 0.02999999999999936,
+        "value": 0.019999999999999574,
         "threshold": "≥ +20 pb",
         "explanation": "Confirma tensión de financiación, no solo movimiento de precios."
       },
@@ -86,7 +86,7 @@
         "key": "stress",
         "label": "Pérdida de la función refugio / estrés",
         "active": false,
-        "value": 17.0,
+        "value": 17.35,
         "threshold": "VIX ≥ 35",
         "explanation": "Filtro conservador: exige estrés de mercado además del movimiento de precios."
       },
@@ -94,7 +94,7 @@
         "key": "global_duration",
         "label": "Reprecio global de duración",
         "active": false,
-        "value": -0.24209999999999976,
+        "value": -0.20999999999999996,
         "threshold": "mediana pares ≥ +30 pb en 92 días",
         "explanation": "Japón, Alemania, Reino Unido, Noruega y eurozona sirven como cesta de pares."
       },
@@ -102,7 +102,7 @@
         "key": "us_specific",
         "label": "Prima estadounidense relativa",
         "active": false,
-        "value": 0.25209999999999955,
+        "value": 0.2699999999999996,
         "threshold": "EE. UU.−pares ≥ +35 pb en 92 días",
         "explanation": "Busca deterioro relativo y no solo un movimiento mundial de duración."
       }
@@ -129,7 +129,7 @@
       "source": "U.S. Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "value": 4.45,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -142,8 +142,8 @@
       "stale_after_days": 7,
       "source": "U.S. Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "value": 4.86,
-      "observation_date": "2026-12-21",
+      "value": 4.85,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -157,7 +157,7 @@
       "source": "U.S. Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "value": 5.02,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -171,7 +171,7 @@
       "source": "U.S. Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "value": 5.41,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -184,8 +184,8 @@
       "stale_after_days": 7,
       "source": "U.S. Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "value": 2.87,
-      "observation_date": "2026-12-21",
+      "value": 2.86,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -198,8 +198,8 @@
       "stale_after_days": 7,
       "source": "Derivado Treasury nominal − real",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "value": 2.1499999999999995,
-      "observation_date": "2026-12-21",
+      "value": 2.1599999999999997,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -212,9 +212,9 @@
       "stale_after_days": 7,
       "source": "Federal Reserve Bank of New York",
       "source_url": "https://markets.newyorkfed.org/",
-      "value": 4.18,
-      "observation_date": "2026-12-18",
-      "age_days": 4,
+      "value": 4.17,
+      "observation_date": "2026-12-21",
+      "age_days": 2,
       "quality": "ok"
     },
     {
@@ -228,7 +228,7 @@
       "source_url": "https://www.federalreserve.gov/datadownload/",
       "value": 4.15,
       "observation_date": "2026-12-22",
-      "age_days": 0,
+      "age_days": 1,
       "quality": "ok"
     },
     {
@@ -240,8 +240,8 @@
       "stale_after_days": 7,
       "source": "Federal Reserve Bank of New York",
       "source_url": "https://markets.newyorkfed.org/",
-      "value": 0.296,
-      "observation_date": "2026-12-21",
+      "value": 0.262,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -256,7 +256,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h41/current/h41.htm",
       "value": 6749679.0,
       "observation_date": "2026-12-16",
-      "age_days": 6,
+      "age_days": 7,
       "quality": "ok"
     },
     {
@@ -270,7 +270,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h41/current/h41.htm",
       "value": 924399.0,
       "observation_date": "2026-12-16",
-      "age_days": 6,
+      "age_days": 7,
       "quality": "ok"
     },
     {
@@ -282,8 +282,8 @@
       "stale_after_days": 7,
       "source": "Cboe Global Markets",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "value": 17.0,
-      "observation_date": "2026-12-21",
+      "value": 17.35,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -298,7 +298,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h10/current/",
       "value": 125.8799,
       "observation_date": "2026-12-18",
-      "age_days": 4,
+      "age_days": 5,
       "quality": "ok"
     },
     {
@@ -312,7 +312,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h10/current/",
       "value": 1.0693,
       "observation_date": "2026-12-18",
-      "age_days": 4,
+      "age_days": 5,
       "quality": "ok"
     },
     {
@@ -326,7 +326,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h10/current/",
       "value": 9.9777,
       "observation_date": "2026-12-18",
-      "age_days": 4,
+      "age_days": 5,
       "quality": "ok"
     },
     {
@@ -340,7 +340,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h10/current/",
       "value": 161.67,
       "observation_date": "2026-12-18",
-      "age_days": 4,
+      "age_days": 5,
       "quality": "ok"
     },
     {
@@ -354,7 +354,7 @@
       "source_url": "https://www.federalreserve.gov/releases/h10/current/",
       "value": 6.703,
       "observation_date": "2026-12-18",
-      "age_days": 4,
+      "age_days": 5,
       "quality": "ok"
     },
     {
@@ -368,7 +368,7 @@
       "source_url": "https://www.lbma.org.uk/prices-and-data/precious-metal-prices",
       "value": 4144.4,
       "observation_date": "2026-09-28",
-      "age_days": 85,
+      "age_days": 86,
       "quality": "stale"
     },
     {
@@ -380,8 +380,8 @@
       "stale_after_days": 7,
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
-      "value": 45252.28125498773,
-      "observation_date": "2026-12-22",
+      "value": 47326.54924575307,
+      "observation_date": "2026-12-23",
       "age_days": 0,
       "quality": "ok"
     },
@@ -396,7 +396,7 @@
       "source_url": "https://www.eia.gov/opendata/",
       "value": 83.33,
       "observation_date": "2026-12-15",
-      "age_days": 7,
+      "age_days": 8,
       "quality": "ok"
     },
     {
@@ -410,7 +410,7 @@
       "source_url": "https://www.eia.gov/opendata/",
       "value": 3.29,
       "observation_date": "2026-12-15",
-      "age_days": 7,
+      "age_days": 8,
       "quality": "ok"
     },
     {
@@ -422,8 +422,8 @@
       "stale_after_days": 10,
       "source": "Ministry of Finance Japan",
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
-      "value": 2.744,
-      "observation_date": "2026-12-21",
+      "value": 2.754,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -436,9 +436,9 @@
       "stale_after_days": 10,
       "source": "Deutsche Bundesbank",
       "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-      "value": 3.2,
-      "observation_date": "2026-12-21",
-      "age_days": 1,
+      "value": 3.24,
+      "observation_date": "2026-12-23",
+      "age_days": 0,
       "quality": "ok"
     },
     {
@@ -452,7 +452,7 @@
       "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
       "value": 5.0,
       "observation_date": "2026-12-17",
-      "age_days": 5,
+      "age_days": 6,
       "quality": "ok"
     },
     {
@@ -464,8 +464,8 @@
       "stale_after_days": 10,
       "source": "Norges Bank",
       "source_url": "https://www.norges-bank.no/en/topics/Statistics/norwegian-government-securities/generiske-statsrenter/",
-      "value": 4.256,
-      "observation_date": "2026-12-21",
+      "value": 4.276,
+      "observation_date": "2026-12-22",
       "age_days": 1,
       "quality": "ok"
     },
@@ -478,9 +478,9 @@
       "stale_after_days": 10,
       "source": "European Central Bank",
       "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-      "value": 3.2139250102,
-      "observation_date": "2026-12-17",
-      "age_days": 5,
+      "value": 3.2798342713,
+      "observation_date": "2026-12-22",
+      "age_days": 1,
       "quality": "ok"
     },
     {
@@ -492,9 +492,9 @@
       "stale_after_days": 7,
       "source": "U.S. Treasury Fiscal Data",
       "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
-      "value": 40858694.366824344,
-      "observation_date": "2026-12-18",
-      "age_days": 4,
+      "value": 40866811.79935339,
+      "observation_date": "2026-12-21",
+      "age_days": 2,
       "quality": "ok"
     },
     {
@@ -508,7 +508,7 @@
       "source_url": "https://db.nomics.world/BEA/NIPA-T30200/A091RC-Q",
       "value": 1328.827,
       "observation_date": "2026-09-30",
-      "age_days": 83,
+      "age_days": 84,
       "quality": "ok"
     },
     {
@@ -522,7 +522,7 @@
       "source_url": "https://db.nomics.world/BEA/NIPA-T10105/A191RC-Q",
       "value": 33056.203,
       "observation_date": "2026-09-30",
-      "age_days": 83,
+      "age_days": 84,
       "quality": "ok"
     },
     {
@@ -536,7 +536,7 @@
       "source_url": "https://www.bls.gov/cpi/data.htm",
       "value": 337.196,
       "observation_date": "2026-11-01",
-      "age_days": 51,
+      "age_days": 52,
       "quality": "warning"
     },
     {
@@ -550,7 +550,7 @@
       "source_url": "https://www.bls.gov/cps/data.htm",
       "value": 4.0,
       "observation_date": "2026-11-01",
-      "age_days": 51,
+      "age_days": 52,
       "quality": "warning"
     },
     {
@@ -564,7 +564,7 @@
       "source_url": "https://www.regardsofwallstreet.com/data/capex",
       "value": 45.2,
       "observation_date": "2026-09-30",
-      "age_days": 83,
+      "age_days": 84,
       "quality": "ok"
     },
     {
@@ -578,7 +578,7 @@
       "source_url": "https://www.regardsofwallstreet.com/data/capex",
       "value": 51.355,
       "observation_date": "2026-09-30",
-      "age_days": 83,
+      "age_days": 84,
       "quality": "ok"
     },
     {
@@ -592,7 +592,7 @@
       "source_url": "https://www.regardsofwallstreet.com/data/capex",
       "value": 75.878,
       "observation_date": "2026-09-30",
-      "age_days": 83,
+      "age_days": 84,
       "quality": "ok"
     },
     {
@@ -606,7 +606,7 @@
       "source_url": "https://www.regardsofwallstreet.com/data/capex",
       "value": 34.91,
       "observation_date": "2026-09-30",
-      "age_days": 83,
+      "age_days": 84,
       "quality": "ok"
     },
     {
@@ -620,7 +620,7 @@
       "source_url": "https://www.regardsofwallstreet.com/data/capex",
       "value": 30.825,
       "observation_date": "2026-11-30",
-      "age_days": 22,
+      "age_days": 23,
       "quality": "ok"
     }
   ]
