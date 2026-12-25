@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T14:28:34.532036+00:00",
-  "report_date": "2026-12-24",
+  "updated_at": "2026-12-25T14:21:54.037897+00:00",
+  "report_date": "2026-12-25",
   "asof": "2026-12-18",
   "block_asof": {
     "URP": "2026-12-18",
@@ -12,55 +12,55 @@
   "freshness": {
     "quality": "stale",
     "label": "Obsoleto",
-    "latest_input_date": "2026-12-23",
+    "latest_input_date": "2026-12-24",
     "latest_block_date": "2026-12-18",
     "oldest_block": "URR",
     "oldest_block_date": "2026-09-28",
-    "maximum_business_day_lag": 62,
+    "maximum_business_day_lag": 63,
     "unavailable_blocks": [],
     "blocks": {
       "URP": {
         "asof": "2026-12-18",
-        "business_day_lag": 3,
-        "status": "delayed",
-        "label": "Retrasado",
+        "business_day_lag": 4,
+        "status": "stale",
+        "label": "Obsoleto",
         "inputs": {
-          "UST30": "2026-12-23",
+          "UST30": "2026-12-24",
           "BROAD_USD": "2026-12-18",
-          "VIX": "2026-12-23",
-          "US_BUND": "2026-12-23"
+          "VIX": "2026-12-24",
+          "US_BUND": "2026-12-24"
         }
       },
       "URR": {
         "asof": "2026-09-28",
-        "business_day_lag": 62,
+        "business_day_lag": 63,
         "status": "stale",
         "label": "Obsoleto",
         "inputs": {
-          "UST30": "2026-12-23",
+          "UST30": "2026-12-24",
           "BROAD_USD": "2026-12-18",
-          "VIX": "2026-12-23",
-          "US_BUND": "2026-12-23",
+          "VIX": "2026-12-24",
+          "US_BUND": "2026-12-24",
           "GOLD": "2026-09-28",
-          "REAL_10Y": "2026-12-23"
+          "REAL_10Y": "2026-12-24"
         }
       },
       "DSS": {
         "asof": "2026-12-18",
-        "business_day_lag": 3,
-        "status": "delayed",
-        "label": "Retrasado",
+        "business_day_lag": 4,
+        "status": "stale",
+        "label": "Obsoleto",
         "inputs": {
-          "UST30": "2026-12-23",
+          "UST30": "2026-12-24",
           "BROAD_USD": "2026-12-18",
-          "VIX": "2026-12-23"
+          "VIX": "2026-12-24"
         }
       },
       "NKS": {
         "asof": "2026-12-18",
-        "business_day_lag": 3,
-        "status": "delayed",
-        "label": "Retrasado",
+        "business_day_lag": 4,
+        "status": "stale",
+        "label": "Obsoleto",
         "inputs": {
           "EUR_NOK": "2026-12-18",
           "NOK_SEK": "2026-12-18",
@@ -70,9 +70,9 @@
       },
       "NRS": {
         "asof": "2026-12-18",
-        "business_day_lag": 3,
-        "status": "delayed",
-        "label": "Retrasado",
+        "business_day_lag": 4,
+        "status": "stale",
+        "label": "Obsoleto",
         "inputs": {
           "EUR_NOK": "2026-12-18",
           "NOK_SEK": "2026-12-18",
@@ -97,5 +97,5 @@
       "DEXUSEU"
     ]
   },
-  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-23,DEXNOUS:2026-12-23,DEXSDUS:2026-12-23,DEXUSEU:2026-12-23"
+  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24,DEXNOUS:2026-12-24,DEXSDUS:2026-12-24,DEXUSEU:2026-12-24"
 }
