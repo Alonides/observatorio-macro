@@ -1,10 +1,10 @@
-# Informe Debt/NOK · 2026-12-25
+# Informe Debt/NOK · 2026-12-28
 
 **Estado oficial: Normal.** Sin configuración activa de crisis; vigilancia estructural normal
 
 El detector no identifica actualmente una configuración de crisis de deuda/dólar ni estrés material de NOK.
 
-**Actualizado en Oslo:** 2026-12-25 15:21. **Último dato oficial disponible:** 2026-12-24. **Bloque oficial más retrasado:** URR (63 días hábiles).
+**Actualizado en Oslo:** 2026-12-28 19:03. **Último dato oficial disponible:** 2026-12-24. **Bloque oficial más retrasado:** URR (63 días hábiles).
 
 ## Frescura oficial de los bloques
 
@@ -51,21 +51,21 @@ La vía rápida usa proxies primarios o secundarios expresamente identificados y
 | URP | 0.00 | 0.00 | 0.00 | inactive | 2026-12-18 |
 | URR | 0.00 | 0.00 | 0.00 | inactive | 2026-09-28 |
 | DSS | 0.00 | 0.00 | 0.00 | inactive | 2026-12-18 |
-| NKS | 5.41 | 7.91 | 2.50 | normal | 2026-12-23 |
-| NRS | 0.00 | 0.00 | 0.00 | inactive | 2026-12-23 |
+| NKS | 5.41 | 5.41 | 0.00 | normal | 2026-12-18 |
+| NRS | 0.00 | 0.00 | 0.00 | inactive | 2026-12-18 |
 
 ### Puentes de datos
 
 | Serie | Estado | Oficial hasta | Proxy hasta | Extensión hasta | Correlación | Error medio |
 |---|---|---|---|---|---:|---:|
-| DEXUSEU | active | 2026-12-18 | 2026-12-24 | 2026-12-24 | 0.593 | 0.259 pp |
-| DEXNOUS | active | 2026-12-18 | 2026-12-24 | 2026-12-24 | 0.677 | 0.326 pp |
-| DEXSDUS | active | 2026-12-18 | 2026-12-24 | 2026-12-24 | 0.679 | 0.293 pp |
-| DTWEXBGS | rejected | 2026-12-18 | 2026-12-24 | — | 0.549 | 0.195 pp |
+| DEXUSEU | expired | 2026-12-18 | 2026-12-28 | — | 0.591 | 0.266 pp |
+| DEXNOUS | expired | 2026-12-18 | 2026-12-28 | — | 0.668 | 0.331 pp |
+| DEXSDUS | expired | 2026-12-18 | 2026-12-28 | — | 0.681 | 0.295 pp |
+| DTWEXBGS | expired | 2026-12-18 | 2026-12-28 | — | 0.546 | 0.200 pp |
 | DCOILBRENTEU | active | 2026-12-22 | 2026-12-24 | 2026-12-24 | 0.699 | 2.102 pp |
 
 **Fuentes rápidas no disponibles:**
-- CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-12-07: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=12%2F07%2F2026: HTTP Error 403: Forbidden
+- CME_WTI_SETTLEMENT: CME WTI settlements unavailable: 2026-12-10: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=12%2F10%2F2026: HTTP Error 403: Forbidden
 
 ## Método y límites
 

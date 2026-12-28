@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "model_version": "1.0.3",
-  "generated_at": "2026-12-25T14:21:54.037897+00:00",
-  "generated_at_oslo": "2026-12-25T15:21:54.037897+01:00",
-  "report_date": "2026-12-25",
-  "mode": "daily",
+  "generated_at": "2026-12-28T18:03:06.081953+00:00",
+  "generated_at_oslo": "2026-12-28T19:03:06.081953+01:00",
+  "report_date": "2026-12-28",
+  "mode": "weekly",
   "asof": "2026-12-18",
   "block_asof": {
     "URP": "2026-12-18",
@@ -1008,7 +1008,7 @@
     "delivery": "Panel web y notificación de GitHub asignada a Alonides"
   },
   "delivery_note": "El informe periódico se publica en el panel. GitHub crea o comenta un hilo asignado a Alonides, que normalmente genera un aviso por correo.",
-  "notification_title": "Debt/NOK · Normal · 2026-12-25",
+  "notification_title": "Debt/NOK · Normal · 2026-12-28",
   "fast_lane": {
     "version": "1.0.3",
     "provisional": true,
@@ -1021,19 +1021,19 @@
     "divergence": false,
     "review_required": false,
     "message": "La vía rápida provisional no eleva el nivel de la lectura oficial.",
-    "asof": "2026-12-23",
+    "asof": "2026-12-18",
     "block_asof": {
       "URP": "2026-12-18",
       "URR": "2026-09-28",
       "DSS": "2026-12-18",
-      "NKS": "2026-12-23",
-      "NRS": "2026-12-23"
+      "NKS": "2026-12-18",
+      "NRS": "2026-12-18"
     },
     "freshness": {
       "quality": "stale",
       "label": "Obsoleto",
       "latest_input_date": "2026-12-24",
-      "latest_block_date": "2026-12-23",
+      "latest_block_date": "2026-12-18",
       "oldest_block": "URR",
       "oldest_block_date": "2026-09-28",
       "maximum_business_day_lag": 63,
@@ -1077,26 +1077,26 @@
           }
         },
         "NKS": {
-          "asof": "2026-12-23",
-          "business_day_lag": 1,
-          "status": "fresh",
-          "label": "Actualizado",
+          "asof": "2026-12-18",
+          "business_day_lag": 4,
+          "status": "stale",
+          "label": "Obsoleto",
           "inputs": {
-            "EUR_NOK": "2026-12-24",
-            "NOK_SEK": "2026-12-24",
-            "NOK_RESIDUAL": "2026-12-24",
+            "EUR_NOK": "2026-12-18",
+            "NOK_SEK": "2026-12-18",
+            "NOK_RESIDUAL": "2026-12-18",
             "NORWAY_BUND": "2026-12-23"
           }
         },
         "NRS": {
-          "asof": "2026-12-23",
-          "business_day_lag": 1,
-          "status": "fresh",
-          "label": "Actualizado",
+          "asof": "2026-12-18",
+          "business_day_lag": 4,
+          "status": "stale",
+          "label": "Obsoleto",
           "inputs": {
-            "EUR_NOK": "2026-12-24",
-            "NOK_SEK": "2026-12-24",
-            "NOK_RESIDUAL": "2026-12-24",
+            "EUR_NOK": "2026-12-18",
+            "NOK_SEK": "2026-12-18",
+            "NOK_RESIDUAL": "2026-12-18",
             "NORWAY_BUND": "2026-12-23",
             "BRENT": "2026-12-24"
           }
@@ -1134,12 +1134,12 @@
       },
       "NKS": {
         "official_score": 5.41,
-        "provisional_score": 7.91,
-        "delta": 2.5,
+        "provisional_score": 5.41,
+        "delta": 0.0,
         "official_state": "normal",
         "provisional_state": "normal",
         "official_asof": "2026-12-18",
-        "provisional_asof": "2026-12-23"
+        "provisional_asof": "2026-12-18"
       },
       "NRS": {
         "official_score": 0.0,
@@ -1148,7 +1148,7 @@
         "official_state": "inactive",
         "provisional_state": "inactive",
         "official_asof": "2026-12-18",
-        "provisional_asof": "2026-12-23"
+        "provisional_asof": "2026-12-18"
       }
     },
     "operational": {
@@ -1197,13 +1197,13 @@
         "NKS": {
           "key": "NKS",
           "label": "Estrés NOK",
-          "score": 7.91,
+          "score": 5.41,
           "state": "normal",
           "coverage": 1.0,
-          "asof": "2026-12-23",
-          "freshness_status": "fresh",
-          "freshness_label": "Actualizado",
-          "business_day_lag": 1
+          "asof": "2026-12-18",
+          "freshness_status": "stale",
+          "freshness_label": "Obsoleto",
+          "business_day_lag": 4
         },
         "NRS": {
           "key": "NRS",
@@ -1211,10 +1211,10 @@
           "score": 0.0,
           "state": "inactive",
           "coverage": 1.0,
-          "asof": "2026-12-23",
-          "freshness_status": "fresh",
-          "freshness_label": "Actualizado",
-          "business_day_lag": 1
+          "asof": "2026-12-18",
+          "freshness_status": "stale",
+          "freshness_label": "Obsoleto",
+          "business_day_lag": 4
         }
       },
       "data_quality": "complete",
@@ -1228,16 +1228,16 @@
     },
     "bridge": {
       "version": "1.0.3",
-      "generated_at": "2026-12-25T14:21:56.652873+00:00",
+      "generated_at": "2026-12-28T18:03:10.738371+00:00",
       "available": true,
       "status": "active",
       "active_targets": [
-        "DCOILBRENTEU",
-        "DEXNOUS",
-        "DEXSDUS",
-        "DEXUSEU"
+        "DCOILBRENTEU"
       ],
       "rejected_or_expired_targets": [
+        "DEXNOUS",
+        "DEXSDUS",
+        "DEXUSEU",
         "DTWEXBGS"
       ],
       "targets": {
@@ -1251,59 +1251,58 @@
           "maximum_mae_pct": 0.35,
           "maximum_anchor_gap_days": 1,
           "maximum_bridge_move_pct": 3.0,
-          "status": "active",
+          "status": "expired",
           "provisional": true,
           "official_last": "2026-12-18",
-          "proxy_last": "2026-12-24",
-          "bridge_start": "2026-12-21",
-          "bridge_end": "2026-12-24",
-          "bridge_observations": 4,
-          "anchor_date": "2026-12-18",
+          "proxy_last": "2026-12-28",
+          "bridge_start": null,
+          "bridge_end": null,
+          "bridge_observations": 0,
+          "anchor_date": null,
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 56,
-            "correlation": 0.5928,
-            "mae_pct_points": 0.2593,
-            "sign_agreement": 0.75,
-            "overlap_start": "2026-09-29",
+            "overlap_returns": 54,
+            "correlation": 0.591,
+            "mae_pct_points": 0.2662,
+            "sign_agreement": 0.7407,
+            "overlap_start": "2026-10-01",
             "overlap_end": "2026-12-18",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 54,
-                "corr": -0.0363,
-                "mae": 0.4204
+                "n": 52,
+                "corr": -0.0554,
+                "mae": 0.4166
               },
               {
                 "lag": -1,
-                "n": 55,
-                "corr": -0.0784,
-                "mae": 0.4406
+                "n": 53,
+                "corr": -0.0659,
+                "mae": 0.433
               },
               {
                 "lag": 0,
-                "n": 56,
-                "corr": 0.5928,
-                "mae": 0.2593
+                "n": 54,
+                "corr": 0.591,
+                "mae": 0.2662
               },
               {
                 "lag": 1,
-                "n": 57,
-                "corr": 0.0213,
-                "mae": 0.4026
+                "n": 55,
+                "corr": 0.021,
+                "mae": 0.4107
               },
               {
                 "lag": 2,
-                "n": 58,
-                "corr": 0.1834,
-                "mae": 0.3534
+                "n": 56,
+                "corr": 0.193,
+                "mae": 0.353
               }
             ]
           },
-          "reason": "proxy_return_splice",
-          "business_day_gap": 4,
-          "maximum_bridge_move_pct_observed": 0.2429
+          "reason": "official_anchor_too_old",
+          "business_day_gap": 6
         },
         "DEXNOUS": {
           "target": "DEXNOUS",
@@ -1315,59 +1314,58 @@
           "maximum_mae_pct": 0.42,
           "maximum_anchor_gap_days": 1,
           "maximum_bridge_move_pct": 4.0,
-          "status": "active",
+          "status": "expired",
           "provisional": true,
           "official_last": "2026-12-18",
-          "proxy_last": "2026-12-24",
-          "bridge_start": "2026-12-21",
-          "bridge_end": "2026-12-24",
-          "bridge_observations": 4,
-          "anchor_date": "2026-12-18",
+          "proxy_last": "2026-12-28",
+          "bridge_start": null,
+          "bridge_end": null,
+          "bridge_observations": 0,
+          "anchor_date": null,
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 56,
-            "correlation": 0.6766,
-            "mae_pct_points": 0.3262,
-            "sign_agreement": 0.7679,
-            "overlap_start": "2026-09-29",
+            "overlap_returns": 54,
+            "correlation": 0.6681,
+            "mae_pct_points": 0.3307,
+            "sign_agreement": 0.7778,
+            "overlap_start": "2026-10-01",
             "overlap_end": "2026-12-18",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 54,
-                "corr": 0.0939,
-                "mae": 0.5742
+                "n": 52,
+                "corr": 0.0846,
+                "mae": 0.5842
               },
               {
                 "lag": -1,
-                "n": 55,
-                "corr": 0.2497,
-                "mae": 0.4969
+                "n": 53,
+                "corr": 0.255,
+                "mae": 0.4997
               },
               {
                 "lag": 0,
-                "n": 56,
-                "corr": 0.6766,
-                "mae": 0.3262
+                "n": 54,
+                "corr": 0.6681,
+                "mae": 0.3307
               },
               {
                 "lag": 1,
-                "n": 57,
-                "corr": 0.23,
-                "mae": 0.5029
+                "n": 55,
+                "corr": 0.2202,
+                "mae": 0.5026
               },
               {
                 "lag": 2,
-                "n": 58,
-                "corr": 0.3471,
-                "mae": 0.4643
+                "n": 56,
+                "corr": 0.3623,
+                "mae": 0.4642
               }
             ]
           },
-          "reason": "proxy_return_splice",
-          "business_day_gap": 4,
-          "maximum_bridge_move_pct_observed": 0.7206
+          "reason": "official_anchor_too_old",
+          "business_day_gap": 6
         },
         "DEXSDUS": {
           "target": "DEXSDUS",
@@ -1379,59 +1377,58 @@
           "maximum_mae_pct": 0.52,
           "maximum_anchor_gap_days": 1,
           "maximum_bridge_move_pct": 4.0,
-          "status": "active",
+          "status": "expired",
           "provisional": true,
           "official_last": "2026-12-18",
-          "proxy_last": "2026-12-24",
-          "bridge_start": "2026-12-21",
-          "bridge_end": "2026-12-24",
-          "bridge_observations": 4,
-          "anchor_date": "2026-12-18",
+          "proxy_last": "2026-12-28",
+          "bridge_start": null,
+          "bridge_end": null,
+          "bridge_observations": 0,
+          "anchor_date": null,
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 56,
-            "correlation": 0.6791,
-            "mae_pct_points": 0.2929,
-            "sign_agreement": 0.8393,
-            "overlap_start": "2026-09-29",
+            "overlap_returns": 54,
+            "correlation": 0.6807,
+            "mae_pct_points": 0.2946,
+            "sign_agreement": 0.8519,
+            "overlap_start": "2026-10-01",
             "overlap_end": "2026-12-18",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 54,
-                "corr": 0.1456,
-                "mae": 0.5344
+                "n": 52,
+                "corr": 0.1444,
+                "mae": 0.5444
               },
               {
                 "lag": -1,
-                "n": 55,
-                "corr": 0.1039,
-                "mae": 0.5612
+                "n": 53,
+                "corr": 0.1081,
+                "mae": 0.5646
               },
               {
                 "lag": 0,
-                "n": 56,
-                "corr": 0.6791,
-                "mae": 0.2929
+                "n": 54,
+                "corr": 0.6807,
+                "mae": 0.2946
               },
               {
                 "lag": 1,
-                "n": 57,
-                "corr": 0.1971,
-                "mae": 0.537
+                "n": 55,
+                "corr": 0.1957,
+                "mae": 0.5427
               },
               {
                 "lag": 2,
-                "n": 58,
-                "corr": 0.1203,
-                "mae": 0.5164
+                "n": 56,
+                "corr": 0.1261,
+                "mae": 0.5161
               }
             ]
           },
-          "reason": "proxy_return_splice",
-          "business_day_gap": 4,
-          "maximum_bridge_move_pct_observed": 0.3514
+          "reason": "official_anchor_too_old",
+          "business_day_gap": 6
         },
         "DTWEXBGS": {
           "target": "DTWEXBGS",
@@ -1443,57 +1440,58 @@
           "maximum_mae_pct": 0.8,
           "maximum_anchor_gap_days": 1,
           "maximum_bridge_move_pct": 4.0,
-          "status": "rejected",
+          "status": "expired",
           "provisional": true,
           "official_last": "2026-12-18",
-          "proxy_last": "2026-12-24",
+          "proxy_last": "2026-12-28",
           "bridge_start": null,
           "bridge_end": null,
           "bridge_observations": 0,
           "anchor_date": null,
           "validation": {
             "proxy_lag_business_days": 0,
-            "overlap_returns": 56,
-            "correlation": 0.5486,
-            "mae_pct_points": 0.1951,
-            "sign_agreement": 0.6964,
-            "overlap_start": "2026-09-29",
+            "overlap_returns": 54,
+            "correlation": 0.5456,
+            "mae_pct_points": 0.2001,
+            "sign_agreement": 0.6852,
+            "overlap_start": "2026-10-01",
             "overlap_end": "2026-12-18",
             "alignment_method": "best fixed business-day lag in {-2,-1,0,1,2}",
             "candidate_summary": [
               {
                 "lag": -2,
-                "n": 54,
-                "corr": 0.1148,
-                "mae": 0.2843
+                "n": 52,
+                "corr": 0.0972,
+                "mae": 0.2799
               },
               {
                 "lag": -1,
-                "n": 55,
-                "corr": -0.1185,
-                "mae": 0.3367
+                "n": 53,
+                "corr": -0.1028,
+                "mae": 0.3318
               },
               {
                 "lag": 0,
-                "n": 56,
-                "corr": 0.5486,
-                "mae": 0.1951
+                "n": 54,
+                "corr": 0.5456,
+                "mae": 0.2001
               },
               {
                 "lag": 1,
-                "n": 57,
-                "corr": -0.0419,
-                "mae": 0.3095
+                "n": 55,
+                "corr": -0.0425,
+                "mae": 0.3128
               },
               {
                 "lag": 2,
-                "n": 58,
-                "corr": 0.1379,
-                "mae": 0.2614
+                "n": 56,
+                "corr": 0.1544,
+                "mae": 0.2583
               }
             ]
           },
-          "reason": "tracking_correlation_below_threshold"
+          "reason": "official_anchor_too_old",
+          "business_day_gap": 6
         },
         "DCOILBRENTEU": {
           "target": "DCOILBRENTEU",
@@ -1566,12 +1564,12 @@
           "provider": "European Central Bank",
           "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
           "status": "ok",
-          "latest": "2026-12-24",
+          "latest": "2026-12-28",
           "observations": {
-            "ECB_DEXUSEU": 64,
-            "ECB_DEXNOUS": 64,
-            "ECB_DEXSDUS": 64,
-            "ECB_DOLLAR_PROXY": 64
+            "ECB_DEXUSEU": 63,
+            "ECB_DEXNOUS": 63,
+            "ECB_DEXSDUS": 63,
+            "ECB_DOLLAR_PROXY": 63
           },
           "role": "official reference-rate proxy"
         },
@@ -1581,7 +1579,7 @@
           "series": "RWTC",
           "status": "ok",
           "latest": "2026-12-22",
-          "observations": 344,
+          "observations": 341,
           "role": "long official overlap history for oil proxy validation"
         },
         "CME_WTI_SETTLEMENT": {
@@ -1607,17 +1605,17 @@
         }
       },
       "errors": {
-        "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-12-07: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=12%2F07%2F2026: HTTP Error 403: Forbidden"
+        "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-12-10: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=12%2F10%2F2026: HTTP Error 403: Forbidden"
       },
       "method": "Returns from faster primary or explicitly labelled secondary proxy series are spliced to the last official level. Official observations are never overwritten; every splice is short-lived, overlap-validated and provisional."
     },
-    "fingerprint": "normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24,DEXNOUS:2026-12-24,DEXSDUS:2026-12-24,DEXUSEU:2026-12-24",
+    "fingerprint": "normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24",
     "disclaimer": "La vía rápida usa proxies primarios o secundarios expresamente identificados y validados. No confirma por sí sola un cambio de régimen; la lectura oficial conserva prioridad.",
     "terminology_note": "Primary and secondary provisional sources are distinguished from the authoritative official lane.",
     "residual": {
-      "points": 1421,
+      "points": 1417,
       "start": "2021-02-26",
-      "end": "2026-12-24"
+      "end": "2026-12-18"
     }
   },
   "source_status": {
@@ -1635,23 +1633,20 @@
     "official_residual_end": "2026-12-18",
     "fast_bridge_status": "active",
     "fast_bridge_active_targets": [
-      "DCOILBRENTEU",
-      "DEXNOUS",
-      "DEXSDUS",
-      "DEXUSEU"
+      "DCOILBRENTEU"
     ],
     "fast_bridge_errors": {
-      "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-12-07: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=12%2F07%2F2026: HTTP Error 403: Forbidden"
+      "CME_WTI_SETTLEMENT": "CME WTI settlements unavailable: 2026-12-10: https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/425/FUT?tradeDate=12%2F10%2F2026: HTTP Error 403: Forbidden"
     },
-    "fast_residual_points": 1421,
+    "fast_residual_points": 1417,
     "fast_residual_start": "2021-02-26",
-    "fast_residual_end": "2026-12-24"
+    "fast_residual_end": "2026-12-18"
   },
   "notification": {
-    "notify": false,
+    "notify": true,
     "changed": true,
-    "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24,DEXNOUS:2026-12-24,DEXSDUS:2026-12-24,DEXUSEU:2026-12-24",
-    "previous_fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-23,DEXNOUS:2026-12-23,DEXSDUS:2026-12-23,DEXUSEU:2026-12-23",
+    "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24",
+    "previous_fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24,DEXNOUS:2026-12-24,DEXSDUS:2026-12-24,DEXUSEU:2026-12-24",
     "official_material": false,
     "provisional_review": false,
     "channel": "github_issue_notification"

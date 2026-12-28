@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T14:21:54.037897+00:00",
-  "report_date": "2026-12-25",
+  "updated_at": "2026-12-28T18:03:06.081953+00:00",
+  "report_date": "2026-12-28",
   "asof": "2026-12-18",
   "block_asof": {
     "URP": "2026-12-18",
@@ -91,11 +91,8 @@
     "raw_level": "normal",
     "review_required": false,
     "active_targets": [
-      "DCOILBRENTEU",
-      "DEXNOUS",
-      "DEXSDUS",
-      "DEXUSEU"
+      "DCOILBRENTEU"
     ]
   },
-  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24,DEXNOUS:2026-12-24,DEXSDUS:2026-12-24,DEXUSEU:2026-12-24"
+  "fingerprint": "normal|inactive|inactive|inactive|normal|inactive|normal|normal|inactive,inactive,inactive,normal,inactive|DCOILBRENTEU:2026-12-24"
 }
