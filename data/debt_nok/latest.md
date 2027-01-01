@@ -1,20 +1,20 @@
-# Informe Debt/NOK · 2026-12-31
+# Informe Debt/NOK · 2027-01-01
 
 **Estado oficial: Normal.** Sin configuración activa de crisis; vigilancia estructural normal
 
 El detector no identifica actualmente una configuración de crisis de deuda/dólar ni estrés material de NOK.
 
-**Actualizado en Oslo:** 2026-12-31 15:57. **Último dato oficial disponible:** 2026-12-30. **Bloque oficial más retrasado:** URR (67 días hábiles).
+**Actualizado en Oslo:** 2027-01-01 16:26. **Último dato oficial disponible:** 2026-12-31. **Bloque oficial más retrasado:** URR (68 días hábiles).
 
 ## Frescura oficial de los bloques
 
 | Bloque | Datos a | Retraso aproximado | Estado |
 |---|---|---:|---|
-| URP | 2026-12-24 | 4 días hábiles | Obsoleto |
-| URR | 2026-09-28 | 67 días hábiles | Obsoleto |
-| DSS | 2026-12-24 | 4 días hábiles | Obsoleto |
-| NKS | 2026-12-24 | 4 días hábiles | Obsoleto |
-| NRS | 2026-12-24 | 4 días hábiles | Obsoleto |
+| URP | 2026-12-24 | 5 días hábiles | Obsoleto |
+| URR | 2026-09-28 | 68 días hábiles | Obsoleto |
+| DSS | 2026-12-24 | 5 días hábiles | Obsoleto |
+| NKS | 2026-12-24 | 5 días hábiles | Obsoleto |
+| NRS | 2026-12-24 | 5 días hábiles | Obsoleto |
 
 ## Panel oficial de bloques
 
